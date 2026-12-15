@@ -1,66 +1,68 @@
-<h1 align="center" style="text-transform:uppercase; font-size:24px;">Hi 👋, I'm Jerryvik</h1>
-
-
-<p align="center" style="line-height:32px; font-size:14px;font-weight:400;">Hi there! I'm JerryVik, a passionate web designer with a knack for creating visually appealing and user-friendly websites. With a strong background in both design principles and front-end development, I strive to bring digital experiences to life.
-</p>
-
-<h1 align="center" style="text-transform:uppercase; font-size:24px;">💼 Professional Experience</h1>
-<p align="center" style="line-height:32px; font-size:14px;font-weight:400;"> Lead the design team in conceptualizing and implementing website layouts, UI/UX, and visual elements. Collaborate with developers to ensure seamless integration of design into the final product.Conduct user research and testing to gather insights and improve the overall user experience.Worked with various clients to understand their unique business needs and translated them into stunning, responsive websites.pecialized in creating custom WordPress themes and ensuring cross-browser compatibility.
-</p>
-
-
-
-
-
-
-
-
-
-
-
-
-<h1 align="center" style="text-transform:uppercase; font-size:24px;">💻 Languages and Tools</h1>
-
-
-<table align="center">
-<thead>
-<tr>
-<th>Category</th>
-<th>Skills</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Languages</td>
-<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/77a94341662845d3740986b84d8219c0fd4a0a9e4af8e5411c24cec0faee2129/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176615363726970742d3332333333303f7374796c653d666f722d7468652d6261646765266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d463744463145"><img src="https://camo.githubusercontent.com/77a94341662845d3740986b84d8219c0fd4a0a9e4af8e5411c24cec0faee2129/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176615363726970742d3332333333303f7374796c653d666f722d7468652d6261646765266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d463744463145" data-canonical-src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/4a09e2a2a46ff51d57bfe440ca3ff9ec4c2bf576bf5ab89fbd4044fcaf7e3086/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3030374143433f7374796c653d666f722d7468652d6261646765266c6f676f3d74797065736372697074266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/4a09e2a2a46ff51d57bfe440ca3ff9ec4c2bf576bf5ab89fbd4044fcaf7e3086/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3030374143433f7374796c653d666f722d7468652d6261646765266c6f676f3d74797065736372697074266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" style="max-width: 100%;"></a>   <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/bfe6a48836e87b13a16f1f56f88fee428475c2ac29247992ec9b8bcc7154f881/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48544d4c352d4533344632363f7374796c653d666f722d7468652d6261646765266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/bfe6a48836e87b13a16f1f56f88fee428475c2ac29247992ec9b8bcc7154f881/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48544d4c352d4533344632363f7374796c653d666f722d7468652d6261646765266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" style="max-width: 100%;"></a> </td>
-</tr>
-<tr>
-<td>Styling &amp; Frameworks</td>
-<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/472c222e8f240a48ae51cd9b082a1b857be809dcd851a25150890c2da50c13a5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f435353332d3135373242363f7374796c653d666f722d7468652d6261646765266c6f676f3d63737333266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/472c222e8f240a48ae51cd9b082a1b857be809dcd851a25150890c2da50c13a5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f435353332d3135373242363f7374796c653d666f722d7468652d6261646765266c6f676f3d63737333266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/6c62369c4e99b8a15e8bc2252842ba29e6af1a870849ba36b78e534304113437/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5461696c77696e645f4353532d3338423241433f7374796c653d666f722d7468652d6261646765266c6f676f3d7461696c77696e642d637373266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/6c62369c4e99b8a15e8bc2252842ba29e6af1a870849ba36b78e534304113437/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5461696c77696e645f4353532d3338423241433f7374796c653d666f722d7468652d6261646765266c6f676f3d7461696c77696e642d637373266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&amp;logo=tailwind-css&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/8c5a9aede3fb0c0e98333e405a1207ef7b2e25ee97aa2a1113534e84bafc7463/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f536173732d4343363639393f7374796c653d666f722d7468652d6261646765266c6f676f3d73617373266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/8c5a9aede3fb0c0e98333e405a1207ef7b2e25ee97aa2a1113534e84bafc7463/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f536173732d4343363639393f7374796c653d666f722d7468652d6261646765266c6f676f3d73617373266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&amp;logo=sass&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c402bd25609922ab7160b91524aeb125a2e664070816aeb6dd66af9c41f70087/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f426f6f7473747261702d3536334437433f7374796c653d666f722d7468652d6261646765266c6f676f3d626f6f747374726170266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/c402bd25609922ab7160b91524aeb125a2e664070816aeb6dd66af9c41f70087/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f426f6f7473747261702d3536334437433f7374796c653d666f722d7468652d6261646765266c6f676f3d626f6f747374726170266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" style="max-width: 100%;"></a>  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/6c3957842901e5baa389f3bb8758c8966683333b28493013062fcab5fab645e7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3230323332413f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d363144414642"><img src="https://camo.githubusercontent.com/6c3957842901e5baa389f3bb8758c8966683333b28493013062fcab5fab645e7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3230323332413f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d363144414642" data-canonical-src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" style="max-width: 100%;"></a> <a><img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D"/>
- </a></td>
-</tr>
-
-
-
-
-
-
-<tr>
-<td>Design Tools</td>
-<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/da65a05323826aa200875a6c3e902414ecca742fd13e4a982107af1977e06c94/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41646f626525323058442d3437303133373f7374796c653d666f722d7468652d6261646765266c6f676f3d41646f62652532305844266c6f676f436f6c6f723d23464636314636"><img src="https://camo.githubusercontent.com/da65a05323826aa200875a6c3e902414ecca742fd13e4a982107af1977e06c94/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41646f626525323058442d3437303133373f7374796c653d666f722d7468652d6261646765266c6f676f3d41646f62652532305844266c6f676f436f6c6f723d23464636314636" data-canonical-src="https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&amp;logo=Adobe%20XD&amp;logoColor=#FF61F6" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/801cdc5609e87cccfcbcc72804dbe4913d46ab578d6e38ad2afa703e0e13c1d2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41646f6265253230496c6c7573747261746f722d4646394130303f7374796c653d666f722d7468652d6261646765266c6f676f3d61646f6265253230696c6c7573747261746f72266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/801cdc5609e87cccfcbcc72804dbe4913d46ab578d6e38ad2afa703e0e13c1d2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41646f6265253230496c6c7573747261746f722d4646394130303f7374796c653d666f722d7468652d6261646765266c6f676f3d61646f6265253230696c6c7573747261746f72266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&amp;logo=adobe%20illustrator&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/db52c5df4148a599b44fd19c8ba820267d9a7d1ce7d441f957086caa91d29f93/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4669676d612d4632344531453f7374796c653d666f722d7468652d6261646765266c6f676f3d6669676d61266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/db52c5df4148a599b44fd19c8ba820267d9a7d1ce7d441f957086caa91d29f93/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4669676d612d4632344531453f7374796c653d666f722d7468652d6261646765266c6f676f3d6669676d61266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white" style="max-width: 100%;"></a> <a href="https://dribbble.com/Anmol-Baranwal/" rel="nofollow"><img src="https://camo.githubusercontent.com/230c5b4beabb7a047e621797f727553b9c152ea3d8f5302a661823ccc34ff5ad/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4472696262626c652d4541344338393f7374796c653d666f722d7468652d6261646765266c6f676f3d6472696262626c65266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&amp;logo=dribbble&amp;logoColor=white" style="max-width: 100%;"></a></td>
-</tr>
-<tr>
-<td>Learning</td>
-<td><a href="https://www.coursera.org/user/69e4ae79233b116200019fb3f9111083" rel="nofollow"><img src="https://camo.githubusercontent.com/36636f497469f809823ba1e1b7bd39b8a147cb8123ee97f44df939e91baf688d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436f7572736572612d3030353644323f7374796c653d666f722d7468652d6261646765266c6f676f3d436f757273657261266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&amp;logo=Coursera&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/ae0cedaff439dd9caa81c2bca899f652d7e718d4b5aa34df731ffadd23b42753/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f736372696d62612d3242323833413f7374796c653d666f722d7468652d6261646765266c6f676f3d736372696d6261266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/ae0cedaff439dd9caa81c2bca899f652d7e718d4b5aa34df731ffadd23b42753/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f736372696d62612d3242323833413f7374796c653d666f722d7468652d6261646765266c6f676f3d736372696d6261266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/scrimba-2B283A?style=for-the-badge&amp;logo=scrimba&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c68440c47998f20870eb6a8112c96b6b7047476941439a80d60182f51ae614b2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f66726565636f646563616d702d3237323733443f7374796c653d666f722d7468652d6261646765266c6f676f3d66726565636f646563616d70266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/c68440c47998f20870eb6a8112c96b6b7047476941439a80d60182f51ae614b2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f66726565636f646563616d702d3237323733443f7374796c653d666f722d7468652d6261646765266c6f676f3d66726565636f646563616d70266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/freecodecamp-27273D?style=for-the-badge&amp;logo=freecodecamp&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/fa77b9ada2cf700be45eb06bc613a9bd081e972b8dbe199ab15056c7d90b76ea/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5564656d792d4543353235323f7374796c653d666f722d7468652d6261646765266c6f676f3d5564656d79266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/fa77b9ada2cf700be45eb06bc613a9bd081e972b8dbe199ab15056c7d90b76ea/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5564656d792d4543353235323f7374796c653d666f722d7468652d6261646765266c6f676f3d5564656d79266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Udemy-EC5252?style=for-the-badge&amp;logo=Udemy&amp;logoColor=white" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/27ee37e400c2f39c3be8ca448e5e68627e466890e15f1453a6731329b241a5c1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f556461636974792d3032423345343f7374796c653d666f722d7468652d6261646765266c6f676f3d75646163697479266c6f676f436f6c6f723d7768697465"><img src="https://camo.githubusercontent.com/27ee37e400c2f39c3be8ca448e5e68627e466890e15f1453a6731329b241a5c1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f556461636974792d3032423345343f7374796c653d666f722d7468652d6261646765266c6f676f3d75646163697479266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Udacity-02B3E4?style=for-the-badge&amp;logo=udacity&amp;logoColor=white" style="max-width: 100%;"></a></td>
-</tr>
-</tbody>
-</table>
-
-
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jerryvik&show_icons=true&locale=en&layout=compact" alt="jerryvik" /></p>
-
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api?username=jerryvik&show_icons=true&locale=en" alt="jerryvik" /></p>
-
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jerryvik&" alt="jerryvik" /></p>
-
+## Hi, I'm Vikramjeet Singh (Vikramjeet S)
+ 
+**Full Stack Developer & AI Developer** at [Vavensoft](https://vavensoft.com), based in Mohali, Punjab, India.
+ 
+I design and build full stack AI systems that save teams hours and run without babysitting. SaaS platforms, AI agents, CRM automation and custom internal tools, built end to end by one engineer who owns the whole thing, from the database to the deployment.
+ 
+### What I build
+ 
+- **SaaS platforms and web apps** in React, Next.js, Node.js, Python, FastAPI and Django, with multi-tenant setups, role-based access and Stripe billing
+- **Agentic AI systems** with Claude and GPT, multi-agent workflows, MCP servers and RAG over a business's own data
+- **AI features inside existing products**, added to the stack a team already runs
+- **ERP systems, internal tools, dashboards and customer portals** with proper roles and access
+- **CRM automation** with GoHighLevel and HubSpot for lead flow, follow-up and reporting
+- **Workflow automation** with n8n, Make and Zapier
+- **AI voice agents** with Retell, Vapi and Twilio when a project needs them
+ 
+### Tech stack
+ 
+**Frontend** · React · Next.js · TypeScript · Tailwind CSS · Vue.js  
+**Backend** · Python · FastAPI · Django · Node.js · REST and GraphQL APIs · RBAC · multi-tenant SaaS · Stripe  
+**AI** · OpenAI · Claude · Claude Code · agentic AI · LangChain · LangGraph · CrewAI · AutoGen · MCP · RAG · vector databases  
+**CRM and automation** · GoHighLevel · HubSpot · n8n · Make · Zapier · Airtable  
+**Data and cloud** · PostgreSQL · MongoDB · Supabase · AWS · Google Cloud · Azure · Docker  
+**Voice AI** · Retell · Vapi · Twilio
+ 
+### What I have built
+ 
+- **AI platform features** for a product company, working across React, Next.js and Python FastAPI on new AI features in production.
+- **Agentic full stack development** as a long-term developer on a client's product, shipping features with Claude Code and AI agents under proper review and testing.
+- **Listing page automation with Claude Code** that generates and updates large sets of listing pages automatically.
+- **Room dimension extraction backend** for an iOS and Android AR app, built on Supabase.
+- **Transport management system** in Next.js and FastAPI, integrated with Microsoft Dynamics 365 for contracts, drivers, vehicles and shipments.
+- **AI legal chatbot** that answers questions instantly and hands off to a human lawyer for review.
+- **AI email marketing platform** with mass sending, autoresponders, split testing, spam checks and analytics.
+- **AI voice agents for healthcare reception** that handle appointment booking, reminders and follow-up calls around the clock.
+- **n8n AI workflows** including an email reply assistant, a research assistant that writes cited reports from a chat query, a competitor scraper using AI vision, and a pipeline that turns research papers into study material.
+- **Restaurant ordering and POS platform** with QR group ordering, real-time delivery dispatch and Stripe payments.
+ 
+### How I work
+ 
+Good code is only half the job. The rest is clear communication and being reliable. I give honest timelines, share working demos instead of vague updates, respect the scope and document what I build. For healthcare and regulated work I build with HIPAA-aware data handling and proper access control.
+ 
+At Vavensoft we don't do quick MVPs and disappear. We architect systems that scale.
+ 
+### Industries
+ 
+Healthcare · Real estate · Fintech · Home services · Legal tech · HR tech · Ed tech · Logistics · E-commerce · SaaS
+ 
+### Education
+ 
+MSc in Information Technology, Lovely Professional University · Bachelor of Computer Applications, Panjab University, Chandigarh
+ 
+### Find me
+ 
+| Where | Link |
+|---|---|
+| Upwork | [Vikramjeet Singh on Upwork](https://www.upwork.com/freelancers/~01903dc96c855b8245) (shown as "Vikramjeet S." because Upwork displays last names as an initial) |
+| Company | [Vavensoft](https://vavensoft.com) |
+| Agency on Upwork | [Vavensoft on Upwork](https://www.upwork.com/agencies/vavensoft/) |
+| Vavensoft on LinkedIn | [linkedin.com/company/vavensoft-pvt-ltd](https://in.linkedin.com/company/vavensoft-pvt-ltd) |
+| Vavensoft on YouTube | [youtube.com/@VavensoftPvtLtd](https://www.youtube.com/@VavensoftPvtLtd) |
+| Vavensoft on Facebook | [facebook.com/vavensoft](https://www.facebook.com/vavensoft/) |
+| Vavensoft on Instagram | [instagram.com/vavensoft](https://www.instagram.com/vavensoft/) |
+ 
+---
+ 
+*Vikramjeet Singh (shown as Vikramjeet S. on Upwork), Full Stack Developer & AI Developer at Vavensoft Private Limited, Mohali, Punjab, India.*
+ 
